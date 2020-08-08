@@ -1,1 +1,1 @@
-This section will introduce some advancend usages for XNLogger.
+This section will introduce some advanced usages for XNLogger.
